@@ -1,0 +1,6 @@
+{
+  "name": "Al-Hiwar Studio",
+  "description": "Interactive Arabic greetings and conversation studio featuring listen-and-repeat dialogues, masculine and feminine grammar comparisons, and native pronunciation practice.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
